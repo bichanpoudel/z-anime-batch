@@ -1,0 +1,16 @@
+# Only the code goes in the repo. Your images, sheets, settings, logs and the built .exe stay out.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/THIRD_PARTY_NOTICES.md
+!/zanime_batch.py
+!/zanime_gui.py
+!/run_zanime_batch.bat
+!/run_zanime_gui.bat
+!/build_app.bat
+!/zanime.ico
+!/docs/
+!/tests/
+__pycache__/
